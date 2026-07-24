@@ -1,0 +1,24 @@
+name: workorder-dev
+services:
+  backend:
+    image: workorder-app-backend:latest
+    container_name: workorder-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://user:password@db:5432/workorder
+      - REDIS_URL=redis://cache:6379/0
+    volumes:
+      - ./app/backend:/app/backend
+    networks:
+      - workorder-network
+    restart: no
+
+networks:
+  workorder-network:
+    driver: bridge
+
+
+
+
+  
