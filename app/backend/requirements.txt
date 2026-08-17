@@ -3,6 +3,6 @@
 asgiref==3.12.1
 django==6.0.7
 django-restframework==0.0.1
-sqlparse==0.5.5
+sqlparse==0.6.0
 tzdata==2026.3 ; sys_platform == 'win32'
 uuid==1.30
